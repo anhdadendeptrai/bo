@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Giới thiệu về Bố</title>
+  <style>
+    :root {
+      --bg1: #dbeafe;   /* xanh nhạt */
+      --bg2: #e0f2fe;   /* xanh pastel */
+      --bg3: #ffffff;   /* trắng */
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #1e3a8a; /* xanh navy sang trọng */
+      --border: #e5e7eb;
+      --glow: rgba(30,58,138,0.4);
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+      color: var(--text);
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 16px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .profile {
+      display: flex;
+      flex-direction: column;
+      background: var(--card);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      padding: 24px;
+      gap: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .profile:hover {
+      transform: scale(1.02);
+      box-shadow: 0 12px 30px var(--glow);
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #93c5fd;
+      flex-shrink: 0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .avatar:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 20px var(--glow);
+    }
+    .info {
+      flex-grow: 1;
+    }
+    .info div {
+      font-size: 16px;
+      margin: 6px 0;
+    }
+    .info div strong {
+      color: var(--muted);
+    }
+    .description {
+      font-size: 15px;
+      color: #374151;
+      background: #f0f9ff;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .description:hover {
+      transform: scale(1.01);
+      box-shadow: 0 6px 16px var(--glow);
+    }
+    .gallery {
+      background: var(--card);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+      padding: 20px;
+      margin-top: 32px;
+    }
+    .gallery h2 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .photo {
+      width: 100%;
+      aspect-ratio: 4/3;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #e0f2fe;
+      border: 1px solid #e5e7eb;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .photo:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 24px var(--glow);
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: #6b7280;
+    }
+
+    @media (min-width: 560px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Giới thiệu về Bố</h1>
+      <p>Một góc nhỏ lưu giữ yêu thương và sự kính trọng</p>
+    </header>
+
+    <section class="profile">
+      <div class="top">
+        <div class="avatar">
+          <img src="bo.jpg" alt="Ảnh chân dung của bố" />
+        </div>
+        <div class="info">
+          <div><strong>Họ và tên:</strong> Đỗ Minh Lợi</div>
+          <div><strong>Năm sinh:</strong> 1979</div>
+          <div><strong>Số điện thoại:</strong> 0977341379</div>
+          <div><strong>Email:</strong> ***********@gmail.com</div>
+        </div>
+      </div>
+      <div class="description">
+        Bố tôi là người sống nguyên tắc, điềm tĩnh và luôn giữ vững trách nhiệm với gia đình.  
+        Qua từng hành động nhỏ, bố dạy tôi về sự kiên trì, lòng tự trọng và cách trở thành một người đàn ông đúng nghĩa.
+      </div>
+    </section>
+
+    <section class="gallery">
+      <h2>Hình ảnh của bố</h2>
+      <div class="grid">
+        <div class="photo"><img src="anh.jpg"/></div>
+        <div class="photo"><img src="anh2.jpg" alt="Bố bên gia đình" /></div>
+        <div class="photo"><img src="anh3.jpg" alt="Bố trong công việc" /></div>
+        <div class="photo"><img src="anh4.jpg" alt="Khoảnh khắc đời thường" /></div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 — ductri
+    </footer>
+  </div>
+</body>
+</html>
